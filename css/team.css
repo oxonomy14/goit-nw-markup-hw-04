@@ -46,4 +46,31 @@
 
 .team-text {
   text-align: center;
+  margin-bottom: 8px;
+}
+
+.team-social-list {
+  display: flex;
+  gap: 24px;
+}
+
+.team-social-icon-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  width: 40px;
+  height: 40px;
+  background-color: #4d5ae5;
+  transition: background-color 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.team-social-icon {
+  width: 16px;
+  height: 16px;
+  fill: #f4f4fd;
+}
+
+.team-social-icon-wrapper:hover {
+  background-color: #404bbf;
 }
